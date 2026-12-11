@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>AV Grabber</title>
+<link>https://github.com/erikjrussell/av-grabber-updates/releases/latest/download/appcast.xml</link>
+<language>en</language>
+<item>
+  <title>Version 1.0.12</title>
+  <pubDate>Fri, 11 Dec 2026 14:00:49 GMT</pubDate>
+  <sparkle:version>13</sparkle:version>
+  <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+  <description><![CDATA[<p>AV Grabber now updates itself. It checks for new versions once a day and asks before installing, and an update always waits until your downloads are finished.</p><p>You can also choose AV Grabber &gt; Check for Updates… at any time.</p>]]></description>
+  <enclosure url="https://github.com/erikjrussell/av-grabber-updates/releases/download/v1.0.12/AV-Grabber-1.0.12.dmg" sparkle:edSignature="Bn64G3m/zYpob6bhYno7aUb1qtT779vkKLT4/UZzV37ZC+5F1PUKZiQzCoOf8vz1UuloG52qtNProw0VrTu1AA==" length="166443321" type="application/octet-stream"/>
+</item>
+</channel>
+</rss>
